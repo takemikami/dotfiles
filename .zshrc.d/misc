@@ -3,3 +3,5 @@ export EDITOR=nvim
 
 disable r
 
+bindkey '\e[109;5u' accept-line
+
